@@ -1,0 +1,116 @@
+body{background:radial-gradient(circle at 20% 0,#24506b,#101b2b 55%) fixed #101b2b;color:#d5e3ee;font-family:'Inter',sans-serif}
+
+.ventana{max-width:1100px}
+
+.nav-tabs{border:0;flex-wrap:nowrap;overflow-x:auto}
+
+.nav-tabs .nav-link{color:#9fb8cc;background:#0b131f;border:0;margin-right:3px;border-radius:12px 12px 0 0;white-space:nowrap}
+
+.nav-tabs .nav-link.active{background:#1b2d43;color:#fff;box-shadow:inset 0 3px #5fd4f4}
+
+.contenido{background:#1b2d43;border-radius:0 8px 8px 8px}
+
+.panel{background:#0f1a29cc;border-radius:6px}
+
+.avatar{width:170px;height:170px;border:3px solid #5fd4f4;background:#2c4a66;object-fit:cover;animation:brillo 3s ease-in-out infinite}
+
+@keyframes brillo{50%{box-shadow:0 0 24px #5fd4f4}}
+
+.vista{animation:entra .4s}
+
+@keyframes entra{from{opacity:0;transform:translateY(10px)}}
+
+.proyecto{transition:transform .2s,box-shadow .2s}
+
+.proyecto:hover{transform:translateX(6px);box-shadow:-4px 0 #5fd4f4}
+
+.portada{min-height:130px;background:linear-gradient(120deg,#2c4a66,#17283c)}
+
+.progress{background:#0b131f}.progress-bar{background:#5fd4f4}
+
+h2{font-size:1.2rem}a{color:#5fd4f4}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+h1,h2,.card-title,.nav-link{font-family:'Chakra Petch',sans-serif}
+
+.tarjeta{background:linear-gradient(160deg,#24405a,#0f1a29);border:1px solid #2f506c;transition:transform .2s,border-color .2s}
+
+.tarjeta:hover{transform:translateY(-4px);border-color:#5fd4f4}
+
+.card-title{overflow-wrap:anywhere}
+
+.nav-link{transition:background .2s,color .2s}
+
+.btn{transition:transform .2s}.btn:hover{transform:scale(1.06)}
+
+.progress-bar{animation:llenar 1.2s ease-out}
+
+@keyframes llenar{from{width:0}}
+
+.modal.fade .modal-dialog{transform:scale(.85)}.modal.show .modal-dialog{transform:none}
+
+h1{animation:entra .8s backwards}
+
+.avatar{animation:brillo 1.8s ease-in-out infinite,flotar 3s ease-in-out infinite}
+
+@keyframes brillo{50%{box-shadow:0 0 45px 10px #5fd4f4}}
+
+@keyframes flotar{50%{transform:translateY(-12px)}}
+
+h1{animation:titulo 1s backwards}
+
+@keyframes titulo{from{opacity:0;transform:translateX(-80px)}}
+
+.tarjeta{position:relative;overflow:hidden}
+
+.tarjeta::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#8ee6ff55 50%,transparent 65%);transform:translateX(-100%);animation:destello 3.5s infinite}
+
+@keyframes destello{40%,100%{transform:translateX(100%)}}
+
+.tarjeta:hover,.tarjeta:active{transform:translateY(-10px) scale(1.03);box-shadow:0 12px 30px #5fd4f466}
+
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+
+.carga{position:fixed;inset:0;z-index:3000;background:#101b2b;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s}
+
+.carga.fuera{opacity:0}
+
+.carga-barra{width:min(260px,70vw);height:10px;background:#0b131f;margin:12px 0;border-radius:5px;overflow:hidden}
+
+.carga-barra span{display:block;height:100%;background:#5fd4f4;animation:llenar 2.5s ease-in-out}
+
+#profesion{min-height:3em}#profesion::after{content:"|";color:#5fd4f4}
+
+.pila{position:fixed;right:12px;bottom:12px;z-index:2000;display:grid;gap:8px}
+
+.logro{position:relative;overflow:hidden;display:flex;gap:12px;align-items:center;min-width:240px;padding:12px 16px;background:#0b131f;border:2px solid #5fd4f4;border-radius:8px;animation:entraLogro .8s cubic-bezier(.2,1.6,.4,1),pulso 1s .8s 3}
+
+.logro span{font-size:2rem}
+
+@keyframes sube{from{opacity:0;transform:translateY(120%)}}
+
+.logro span{display:inline-block;animation:trofeo 1.2s .4s 2}
+
+.logro::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#8ee6ff66 50%,transparent 65%);transform:translateX(-100%);animation:destello 2s .6s 2}
+
+.logro.sale{animation:saleLogro .6s ease-in forwards}
+
+@keyframes entraLogro{from{opacity:0;transform:translateX(130%) scale(.5)}}
+
+@keyframes saleLogro{to{opacity:0;transform:translateX(130%)}}
+
+@keyframes pulso{50%{box-shadow:0 0 30px 6px #5fd4f4}}
+
+@keyframes trofeo{30%{transform:rotate(-25deg) scale(1.5)}60%{transform:rotate(25deg) scale(1.5)}}
+
+@media(prefers-reduced-motion:reduce){.logro,.logro span,.logro::after,.logro.sale{animation:none!important}}
+
+.carga img{width:500px;height:500px;object-fit:contain;margin-bottom:-120px}
+
+.inspo{display:block;height:100%;color:inherit;text-decoration:none;transition:transform .3s,box-shadow .3s}
+
+.inspo img{width:100%;height:260px;object-fit:cover;object-position:top;border-radius:4px}
+
+.inspo:hover,.inspo:active{transform:translateY(-8px);box-shadow:0 10px 28px #5fd4f466}
+
